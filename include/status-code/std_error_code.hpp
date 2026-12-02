@@ -136,7 +136,7 @@ protected:
 
 namespace detail
 {
-  extern inline _std_error_code_domain *std_error_code_domain_from_category(const std::error_category &category)
+  inline _std_error_code_domain *std_error_code_domain_from_category(const std::error_category &category)
   {
     static constexpr size_t max_items = 64;
     static struct storage_t

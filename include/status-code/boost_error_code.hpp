@@ -144,7 +144,7 @@ protected:
 
 namespace detail
 {
-  extern inline _boost_error_code_domain *
+  inline _boost_error_code_domain *
   boost_error_code_domain_from_category(const boost::system::error_category &category)
   {
     static constexpr size_t max_items = 64;
